@@ -88,6 +88,12 @@
 
 ---
 
+
+---
+
 <p align="center">
-  <i>"Um passo de cada vez, um código de cada vez, sempre evoluindo."</i>
+  <i>"Consagre ao Senhor tudo o que você faz, e os seus planos serão bem-sucedidos."</i>
+  <br><br>
+  <b>Provérbios 16:3 </b>
 </p>
+
