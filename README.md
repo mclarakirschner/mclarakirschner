@@ -14,9 +14,9 @@ Estou ampliando meus conhecimentos em desenvolvimento Full Stack, com foco em co
 
 **Linguagens de programação**
 - Java
+- JavaScript
 - Python
 - C
-- JavaScript
 
 **Desenvolvimento Web**
 - HTML
@@ -30,17 +30,7 @@ Estou ampliando meus conhecimentos em desenvolvimento Full Stack, com foco em co
 **Ferramentas**
 - Git e GitHub
 - Spring Boot
-- Excel
-
----
-
-## 🚀 Projetos
-
-### Copa 2026
-Projeto acadêmico desenvolvido com Java, Angular e Spring Boot, utilizando banco de dados H2.
-
-### BusAlert
-Projeto acadêmico de aplicação para notificações relacionadas a pontos de ônibus, desenvolvido com Java, Spring Boot, Angular e H2.
+- Office
 
 ---
 
