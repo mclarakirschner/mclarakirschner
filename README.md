@@ -1,62 +1,16 @@
-# Olá! Eu sou a Maria Clara Kirschner 👋
 
-🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Fatec Dom Amaury Castanho.
+# Maria Clara.dev
 
-Sou estudante da área de tecnologia, interessada em desenvolvimento de software e sempre buscando aprender novas ferramentas e aprimorar minhas habilidades.
+### Software Developer in Progress
 
-Atualmente, atuo na área de TI da Prefeitura de Sorocaba, com atividades de suporte técnico e atendimento aos usuários (Service Desk).
+**Análise e Desenvolvimento de Sistemas | Full Stack Development**
 
-Estou ampliando meus conhecimentos em desenvolvimento Full Stack, com foco em construir aplicações e desenvolver soluções que unam tecnologia e praticidade.
-
----
-
-## 💻 Tecnologias e ferramentas
-
-**Linguagens de programação**
-- Java
-- JavaScript
-- Python
-- C
-
-**Desenvolvimento Web**
-- HTML
-- CSS
-- Angular
-
-**Banco de dados**
-- SQL
-- H2 Database
-
-**Ferramentas**
-- Git e GitHub
-- Spring Boot
-- Office
+Transformando aprendizado em soluções através do código.
 
 ---
 
-## 📚 Atualmente aprendendo
+**Tecnologias**
 
-- Python
-- Inteligência Artificial aplicada à programação — SENAI
-- Desenvolvimento Full Stack
-- Boas práticas de programação e desenvolvimento de software
+Java • Python • JavaScript • Angular • SQL
 
----
-
-## 🎯 Objetivos
-
-- Evoluir como desenvolvedora de software.
-- Desenvolver projetos práticos e ampliar meu portfólio.
-- Aprimorar meus conhecimentos em desenvolvimento Back-end e Front-end.
-- Aprender novas tecnologias e acompanhar as tendências da área de TI.
-
----
-
-## 📫 Vamos nos conectar?
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Maria%20Clara-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/mclarakirschner)
-[![GitHub](https://img.shields.io/badge/GitHub-mclarakirschner-181717?style=flat&logo=github&logoColor=white)](https://github.com/mclarakirschner)
-
----
-
-⭐ *Obrigada por visitar meu perfil! Estou sempre aberta a aprender, compartilhar conhecimentos e conhecer novas oportunidades na área de tecnologia.*
+**BRAZIL | TECHNOLOGY | SOFTWARE DEVELOPMENT**
