@@ -1,5 +1,5 @@
 
-<h1 align="center">Olá! Eu sou a Maria Clara Kirschner 👩🏻‍💻</h1>
+<h1 align="center">Olá! Eu sou a Maria Clara Kirschner </h1>
 
 <h3 align="center">Estudante de Análise e Desenvolvimento de Sistemas | Desenvolvedora em formação</h3>
 
