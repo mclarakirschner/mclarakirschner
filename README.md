@@ -56,16 +56,6 @@
 
 ---
 
-### 🚀 Projetos em destaque
-
-📌 **Copa 2026**  
-Aplicação acadêmica desenvolvida com Java, Spring Boot, Angular e banco de dados H2.
-
-📌 **BusAlert**  
-Projeto acadêmico voltado à notificação de usuários sobre a chegada aos pontos de ônibus, utilizando Java, Spring Boot, Angular e H2.
-
----
-
 ### 📖 Atualmente estudando
 
 - Python e Inteligência Artificial.
