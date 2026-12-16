@@ -18,8 +18,6 @@
 
 🎓 Estudante de **Análise e Desenvolvimento de Sistemas** na Fatec Dom Amaury Castanho.
 
-💼 Atualmente atuo na área de TI da Prefeitura de Sorocaba, com suporte técnico e atendimento aos usuários (Service Desk).
-
 💡 Tenho interesse em desenvolvimento de software, tecnologia e inovação.
 
 🚀 Estou sempre buscando novos conhecimentos, desenvolvendo projetos e aprimorando minhas habilidades.
