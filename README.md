@@ -22,8 +22,6 @@
 
 🚀 Estou sempre buscando novos conhecimentos, desenvolvendo projetos e aprimorando minhas habilidades.
 
-📚 Atualmente, aprofundando meus estudos em Python e Inteligência Artificial aplicada à programação pelo SENAI.
-
 ---
 
 ### 🛠️ Tecnologias e ferramentas
